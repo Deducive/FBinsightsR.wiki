@@ -14,7 +14,8 @@ You’ll need an access token with ad rights - you can get one through the [Face
 There’s also an option to extend the life of the token [here](https://developers.facebook.com/tools/debug/accesstoken).
 
 ### Get your ad account number
-This is visible in ads manager in business manager and is always prefixed with ‘act_’, eg. act_12344321 .
+This is visible in ads manager in business manager and is always prefixed with ‘act_’,
+eg. act_12344321 .
 
 ## Using the functions
 The instructions in the package are now up to date and visible after loading the package through:
@@ -29,9 +30,11 @@ or,
 
 `?fbins_ag`
 
-fbins_sum has 6 arguments: start_date, until_date, report_level, time_increment, fb_access_token, fb_ad_account
+fbins_sum has 6 arguments:
+start_date, until_date, report_level, time_increment, fb_access_token, fb_ad_account
 
-fbins_ag has 5 arguments:  start_date, until_date, report_level, fb_access_token, fb_ad_account
+fbins_ag has 5 arguments: 
+start_date, until_date, report_level, fb_access_token, fb_ad_account
 
 ... both will return a data frame.
 
